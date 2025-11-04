@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartScreen – AI Resume Screener</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>SmartScreen <span>AI Resume Screener</span></h1>
+    <p>Get instant feedback on your résumé — powered by simulated AI logic!</p>
+
+    <textarea id="resumeText" placeholder="Paste your résumé text here..."></textarea>
+
+    <label for="jobRole">Select Job Role:</label>
+    <select id="jobRole">
+      <option value="frontend">Front-End Developer</option>
+      <option value="data">Data Analyst</option>
+      <option value="pm">Project Manager</option>
+    </select>
+
+    <button id="analyzeBtn">Screen My Resume</button>
+
+    <div id="result" class="hidden">
+      <h2>Analysis Results</h2>
+      <p id="score"></p>
+      <p id="feedback"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
